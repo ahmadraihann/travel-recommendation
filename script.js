@@ -1,5 +1,5 @@
 async function loadDestinations() {
-  const response = await fetch('data.json');
+  const response = await fetch('data.json?v=2');
   const data = await response.json();
   return data.destinations;
 }
