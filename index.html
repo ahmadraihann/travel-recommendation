@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Recommendation</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Travel Recommendation</div>
+      <ul class="nav-links">
+        <li><a href="#home" id="nav-home">Home</a></li>
+        <li><a href="#about" id="nav-about">About Us</a></li>
+        <li><a href="#contact" id="nav-contact">Contact Us</a></li>
+      </ul>
+      <div class="search-bar">
+        <input type="text" id="search-input" placeholder="Search beaches, temples, countries..." />
+        <button id="search-btn">Search</button>
+        <button id="clear-btn">Clear</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="page active">
+      <h1>Discover Your Next Adventure</h1>
+      <p>Welcome to Travel Recommendation, your guide to the world's most beautiful beaches, temples, and countries.</p>
+      <div id="results" class="results"></div>
+    </section>
+
+    <section id="about" class="page">
+      <h1>About Us</h1>
+      <p>Travel Recommendation is a team of passionate travelers dedicated to helping you plan unforgettable journeys. We provide curated recommendations for beaches, temples, and countries around the world.</p>
+      <h2>Guidance for Team Members</h2>
+      <ul>
+        <li>Research destinations thoroughly before adding them to the dataset.</li>
+        <li>Keep descriptions accurate, respectful, and up to date.</li>
+        <li>Test the search feature after every content update.</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="page">
+      <h1>Contact Us</h1>
+      <p>Email: hello@travelrecommendation.example</p>
+      <p>Phone: +1 (555) 123-4567</p>
+      <form id="contact-form">
+        <label for="name">Name</label>
+        <input type="text" id="name" required />
+        <label for="email">Email</label>
+        <input type="email" id="email" required />
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+      <p id="form-status"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

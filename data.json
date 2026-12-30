@@ -1,0 +1,10 @@
+{
+  "destinations": [
+    {"name": "Santorini Beach", "category": "beach", "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600", "description": "A stunning beach with crystal clear water and golden sand."},
+    {"name": "Bondi Beach", "category": "beach", "image": "https://images.unsplash.com/photo-1506953823976-52e1fdc0149a?w=600", "description": "Australia's iconic surf beach with vibrant coastal life."},
+    {"name": "Angkor Wat Temple", "category": "temple", "image": "https://images.unsplash.com/photo-1508009603885-50cf7c579365?w=600", "description": "The magnificent ancient temple complex in Cambodia."},
+    {"name": "Borobudur Temple", "category": "temple", "image": "https://images.unsplash.com/photo-1588668214407-6ea9a6d8c404?w=600", "description": "The world's largest Buddhist temple in Indonesia."},
+    {"name": "Japan", "category": "country", "image": "https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?w=600", "description": "Land of the rising sun, rich in culture and tradition."},
+    {"name": "Italy", "category": "country", "image": "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?w=600", "description": "Home to ancient history, art, and delicious cuisine."}
+  ]
+}
